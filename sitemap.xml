@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://jakeintech.github.io/nightsignal-site/</loc></url>
-  <url><loc>https://jakeintech.github.io/nightsignal-site/press.html</loc></url>
-  <url><loc>https://jakeintech.github.io/nightsignal-site/support.html</loc></url>
+  <url><loc>https://jakeintech.github.io/nightsignal-site/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://jakeintech.github.io/nightsignal-site/how-to-survive-the-night.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://jakeintech.github.io/nightsignal-site/offline-solo-survival-game-iphone.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://jakeintech.github.io/nightsignal-site/press.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://jakeintech.github.io/nightsignal-site/support.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://jakeintech.github.io/nightsignal-site/privacy-policy.html</loc></url>
   <url><loc>https://jakeintech.github.io/nightsignal-site/terms-of-service.html</loc></url>
 </urlset>

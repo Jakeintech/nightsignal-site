@@ -8,6 +8,8 @@ Live at <https://jakeintech.github.io/nightsignal-site/> (GitHub Pages, from `ma
 | Page | URL |
 |---|---|
 | Home (App Store marketing URL) | `/` |
+| Guide: surviving the night | `/how-to-survive-the-night.html` |
+| Guide: playing solo and offline | `/offline-solo-survival-game-iphone.html` |
 | Press kit | `/press.html` |
 | Support and FAQ (App Store support URL) | `/support.html` |
 | Privacy Policy (App Store privacy URL) | `/privacy-policy.html` |
@@ -53,6 +55,10 @@ It also rewrites the text between these marker comments. Everything outside them
 | `<!-- store-release -->` | press | the Release line of the fact sheet |
 
 The alt text for each screenshot is its headline (from `appstore/creative/assets.json`) followed by a description in `SCENES` in `publish_site.py`.
+
+### Written by hand
+
+The two guide pages are not touched by `publish_site.py`. Their numbers (fire fuel, night lengths, creature ranges, beacon defense) come from `GameConfig.cs`, `EnemyBrain.cs` and `RunSession.cs` for version 1.0.0. Check them again when the game's balance changes, and keep the `FAQPage` JSON-LD the same as the visible answers.
 
 ## Publishing
 
